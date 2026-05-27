@@ -1,121 +1,78 @@
 # Kwanele Brian Shabane
+## Junior Software Developer | React • Node.js • Express • SQL
 
-## Software Developer | Full-Stack Developer | IT Graduate
+&gt; Full-stack developer with production experience in South Africa's financial services sector. 
+&gt; Delivered two enterprise systems for KZN Provincial Treasury with formal business case approval.
 
-Enterprise software developer with practical experience building internal business systems during my development internship at KwaZulu-Natal Treasury.
-
----
-
-## About Me
-
-I am an Information Technology graduate with hands-on experience designing, developing, testing, and maintaining enterprise web applications.
-
-My experience includes developing internal government systems focused on:
-
-- Financial systems
-- Assessment platforms
-- Database-driven applications
-- Secure access-controlled web applications
-- Application maintenance and troubleshooting
+📍 **Johannesburg, Gauteng** (Relocating) | 📧 kwanelebrianshabane@gmail.com | 📱 [+27XX XXX XXXX]
 
 ---
 
 ## Technical Skills
 
-### Programming Languages
-- Java
-- JavaScript
-- Python
-- SQL
-
-### Frontend Development
-- React
-- HTML5
-- CSS3
-
-### Backend Development
-- Node.js
-- Express.js
-
-### Databases
-- SQL Server
-- MySQL
-
-### Tools & Platforms
-- Git
-- GitHub
-- VS Code
-- XAMPP
-- Windows
-- Linux
-- AWS
+**Languages & Frameworks:** JavaScript (ES6+), Python, React.js, Node.js, Express.js  
+**Databases:** SQL Server, PostgreSQL, MySQL  
+**Frontend:** React Router, CSS3/Animations, Responsive Design, REST API Integration  
+**Security:** JWT Authentication, Role-Based Access Control, Session Management  
+**Tools:** Git/GitHub, JIRA, VS Code, Axios, IIS  
+**Practices:** SDLC, Agile/Scrum, Code Reviews, Change Management, Operational Compliance
 
 ---
 
 ## Professional Experience
 
-### Development Intern  
-**KwaZulu-Natal Treasury**  
-April 2025 – Present
+### Software Developer (Project-Based) — Freelance/Contracted
+**KZN Provincial Treasury** | 2024 – 2025
 
-Worked on enterprise software solutions supporting internal treasury operations.
+Delivered two production-grade web applications for government financial services initiatives:
 
-Responsibilities included:
-
-- Software development
-- Application testing and debugging
-- Database integration
-- System maintenance
-- Feature enhancement
-- Technical troubleshooting
+- **Full SDLC ownership:** Architecture → Coding → Testing → Deployment → Support
+- Engaged directly with financial services stakeholders (HR, IT Governance, Systems Development)
+- Implemented JWT authentication, RBAC, encrypted data storage
+- Produced technical documentation for non-technical administrators
+- Zero additional licensing costs by leveraging existing SQL Server & IIS
 
 ---
 
-## Enterprise Projects
+## Featured Projects
 
-### Provincial Financial Recovery Plan Portal
-Internal web-based platform supporting the KZN Provincial Financial Recovery Plan (2025–2030).
+### [Online Assessment Management System](https://github.com/Skwera/online-assessment-platform)
+Secure, automated assessment platform for KZN Treasury HR.
 
-**Key Contributions**
-- Web application development
-- Interface improvements
-- Data integration
-- Testing and issue resolution
+- Multi-role platform with token-based authentication
+- Bulk Excel upload, auto-grading, CSV export
+- Anti-cheating: fullscreen enforcement, tab monitoring, violation detection
+- **Business Case Approved:** Document No. 01 (May 2026) — Director: IT Management sign-off
 
----
+**Tech:** React, Node.js, Express, SQL Server, JWT
 
-### Online Assessment Platform
-Secure web-based assessment system for candidate testing and evaluation.
+### [KZN Financial Recovery Plan Portal](https://github.com/Skwera/provincial-financial-recovery-portal)
+Public-facing portal for R12.4B+ provincial financial recovery strategy.
 
-**Key Contributions**
-- Admin dashboard development
-- Candidate management functionality
-- Token-based authentication
-- SQL Server integration
-- Access control implementation
+- JSON-driven CMS enabling non-technical content updates
+- Animated, scroll-triggered React components
+- Mobile-first responsive design
+- Successfully handed over to non-developer stakeholders
 
----
-
-## Software Engineering Focus
-
-I am focused on:
-
-- Full-stack development
-- Enterprise systems
-- Secure application development
-- Database-driven solutions
-- Software maintenance and optimisation
+**Tech:** React, CSS3, Express, JSON CMS
 
 ---
 
-## Career Objective
+## Education
 
-To contribute to innovative software engineering teams where I can build scalable business applications while continuously growing my technical expertise.
+**Diploma in Information Technology (NQF Level 6)**  
+Berea College of Technology | Conferred: September 2025
 
 ---
 
-## Contact
+## References
 
-**Location:** Durban, KwaZulu-Natal, South Africa  
-**Email:** your-email@example.com  
-**GitHub:** https://github.com/Skwera
+- **Osborn Mhlangu** — Assistant Director: Systems Development, KZN Treasury  
+  033 897 4434 | NHLAKANIPHOOSBORN.MHLANGU@kzntreasury.gov.za
+
+- **Nitesh Singh** — KZN Treasury IT  
+  033 897 4558 | nitesh.singh@kzntreasury.gov.za
+
+---
+
+*Currently seeking Junior Software Developer opportunities in Johannesburg, Gauteng.*
