@@ -4,7 +4,7 @@
 &gt; Full-stack developer with production experience in South Africa's financial services sector. 
 &gt; Delivered two enterprise systems for KZN Provincial Treasury with formal business case approval.
 
-📍 **Johannesburg, Gauteng** (Relocating) | 📧 kwanelebrianshabane@gmail.com | 📱 [+27XX XXX XXXX]
+📍 **Johannesburg, Gauteng** (Relocating) | 📧 mbanjwakwanele859@gmail.com | 📱 0815323268
 
 ---
 
